@@ -21,6 +21,10 @@ events:
   # ── 화요일 / Tuesday · 별빛반 ───────────────────────────────────────────────────────
   - host: Korea_Yujin
     name: "KSL 별빛반"
+    paused: true
+    pause_reason:
+      ko: 휴식 중
+      en: On break
     tags: ["class", "vocabulary"]
     kind: class
     level: starlight
@@ -95,6 +99,10 @@ events:
   # 격주 진행(interval: 14). basis 는 실제로 진행한 주의 날짜여야 합니다.
   - host: TOM_JUN
     name: "KSL 자유 모임"
+    paused: true
+    pause_reason:
+      ko: 보류 중
+      en: On hold
     tags: ["social", "practice"]
     kind: social
     role: exploration_head
